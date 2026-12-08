@@ -1,6 +1,6 @@
-# Fantasy ADP report — 2026-12-06
+# Fantasy ADP report — 2026-12-08
 
-_Snapshot 2026-12-06 · 131 days of history collected. Generated automatically by the daily ingest workflow._
+_Snapshot 2026-12-08 · 132 days of history collected. Generated automatically by the daily ingest workflow._
 
 _ESPN ADP is censored above pick 165 — those values mean "very late", not a real average, so they are excluded from arbitrage._
 
@@ -12,9 +12,9 @@ _SLEEPER ADP is censored above pick 691 — those values mean "very late", not a
 
 | source | players | earliest_pick | deepest_pick | pct_decimal_top300 |
 | --- | --- | --- | --- | --- |
-| ESPN | 349 | 1.66 | 170.1 | 99.3 |
+| ESPN | 349 | 1.76 | 170.2 | 99 |
 | SLEEPER | 2498 | 1.4 | 700.9 | 86 |
-| YAHOO | 227 | 1.2 | 143.9 | 90.7 |
+| YAHOO | 225 | 1.2 | 143.9 | 91.1 |
 
 
 ## Resolution tier distribution (fuzzy should stay ~0)
@@ -25,131 +25,127 @@ _SLEEPER ADP is censored above pick 691 — those values mean "very late", not a
 | ESPN | id | 460 |
 | ESPN | team | 110 |
 | SLEEPER | id | 2498 |
-| YAHOO | exact | 205 |
-| YAHOO | team | 22 |
+| YAHOO | exact | 204 |
+| YAHOO | team | 21 |
 
 
 ## Cross-platform arbitrage: leave-one-out median (PPR/1QB)
 
 | player | pos | espn_adp | sleeper_adp | yahoo_adp | outlier_source | rounds | verdict | proj_pts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brian Thomas Jr. | WR | 147.8 | 74.7 | 84.9 | ESPN | 5.7 | CHEAPER on ESPN | 113 |
-| C.J. Stroud | QB | 113.8 | 199.6 | 121.2 | SLEEPER | 6.8 | CHEAPER on SLEEPER | 182 |
-| Chris Godwin Jr. | WR | 151.7 | 92.7 | 94.1 | ESPN | 4.9 | CHEAPER on ESPN | 107 |
-| David Montgomery | RB | 121.9 | 46.9 | 53.8 | ESPN | 6 | CHEAPER on ESPN | 135 |
-| Drake Maye | QB | 105.7 | 47.1 | 49.6 | ESPN | 4.8 | CHEAPER on ESPN | 321 |
-| J.K. Dobbins | RB | 149.4 | 90.1 | 94.9 | ESPN | 4.7 | CHEAPER on ESPN | 160 |
-| Jadarian Price | RB | 127.8 | 61.6 | 63.3 | ESPN | 5.4 | CHEAPER on ESPN | 170 |
-| Jalen Hurts | QB | 119.5 | 58.9 | 54.5 | ESPN | 5.2 | CHEAPER on ESPN | 311 |
-| Jaylen Waddle | WR | 112.2 | 44.6 | 39.8 | ESPN | 5.8 | CHEAPER on ESPN | 139 |
-| Jonah Coleman | RB | 91.6 | 164.8 | 116.2 | SLEEPER | 5.1 | CHEAPER on SLEEPER | 81 |
-| Josh Jacobs | RB | 117.6 | 51.4 | 71.1 | ESPN | 4.7 | CHEAPER on ESPN | 115 |
-| Justin Herbert | QB | 138.1 | 83.2 | 71.1 | ESPN | 5.1 | CHEAPER on ESPN | 186 |
-| Ladd McConkey | WR | 103.4 | 34.8 | 46.8 | ESPN | 5.2 | CHEAPER on ESPN | 147 |
-| MarShawn Lloyd | RB | 144.7 | 137 | 85.6 | YAHOO | 4.6 | pricier on YAHOO | 149 |
-| Marvin Harrison Jr. | WR | 132.2 | 76.6 | 79.4 | ESPN | 4.5 | CHEAPER on ESPN | 117 |
-| Matthew Golden | WR | 66.9 | 125 | 119.1 | ESPN | 4.6 | pricier on ESPN | 133 |
-| Rico Dowdle | RB | 144.2 | 86 | 88.9 | ESPN | 4.7 | CHEAPER on ESPN | 105 |
-| Terry McLaurin | WR | 118.9 | 55.2 | 56.9 | ESPN | 5.2 | CHEAPER on ESPN | 214 |
-| TreVeyon Henderson | RB | 131.9 | 60.6 | 71.1 | ESPN | 5.5 | CHEAPER on ESPN | 171 |
-| Tucker Kraft | TE | 122.5 | 64.6 | 59.7 | ESPN | 5 | CHEAPER on ESPN | 115 |
+| Brian Thomas Jr. | WR | 148 | 74.7 | 84.9 | ESPN | 5.7 | CHEAPER on ESPN | 108 |
+| C.J. Stroud | QB | 124 | 199.6 | 121.2 | SLEEPER | 6.4 | CHEAPER on SLEEPER | 173 |
+| Chris Godwin Jr. | WR | 151.9 | 92.7 | 94.1 | ESPN | 4.9 | CHEAPER on ESPN | 106 |
+| Dalton Kincaid | TE | 146.1 | 88.7 | 93.2 | ESPN | 4.6 | CHEAPER on ESPN | 101 |
+| David Montgomery | RB | 120.6 | 46.9 | 53.8 | ESPN | 5.9 | CHEAPER on ESPN | 130 |
+| Drake Maye | QB | 100.7 | 47.1 | 49.6 | ESPN | 4.4 | CHEAPER on ESPN | 321 |
+| J.K. Dobbins | RB | 149.8 | 90.1 | 94.9 | ESPN | 4.8 | CHEAPER on ESPN | 160 |
+| Jadarian Price | RB | 125.6 | 61.6 | 63.3 | ESPN | 5.3 | CHEAPER on ESPN | 170 |
+| Jalen Hurts | QB | 117.3 | 58.9 | 54.5 | ESPN | 5.1 | CHEAPER on ESPN | 311 |
+| Jaylen Waddle | WR | 106.4 | 44.6 | 39.8 | ESPN | 5.4 | CHEAPER on ESPN | 134 |
+| Jonah Coleman | RB | 104.5 | 164.8 | 116.2 | SLEEPER | 4.5 | CHEAPER on SLEEPER | 73 |
+| Jordan Mason | RB | 162.9 | 109.4 | 110.5 | ESPN | 4.4 | CHEAPER on ESPN | 102 |
+| Josh Jacobs | RB | 117.5 | 51.4 | 71.1 | ESPN | 4.7 | CHEAPER on ESPN | 110 |
+| Justin Herbert | QB | 135.4 | 83.2 | 71.1 | ESPN | 4.8 | CHEAPER on ESPN | 178 |
+| Ladd McConkey | WR | 97 | 34.8 | 46.8 | ESPN | 4.7 | CHEAPER on ESPN | 142 |
+| MarShawn Lloyd | RB | 145 | 137 | 85.6 | YAHOO | 4.6 | pricier on YAHOO | 149 |
+| Rico Dowdle | RB | 144.2 | 86 | 88.9 | ESPN | 4.7 | CHEAPER on ESPN | 101 |
+| Terry McLaurin | WR | 112.1 | 55.2 | 56.9 | ESPN | 4.7 | CHEAPER on ESPN | 214 |
+| TreVeyon Henderson | RB | 129.7 | 60.6 | 71.1 | ESPN | 5.3 | CHEAPER on ESPN | 171 |
+| Tucker Kraft | TE | 125.3 | 64.6 | 59.7 | ESPN | 5.3 | CHEAPER on ESPN | 107 |
 
 
 ## Who’s rising
 
 
-_Last 7 days, as of 2026-12-06. `*_then`/`*_now` are that source's OWN ADP 7 days ago and today — a lower number now than then means rising, higher means falling. '—' means that source has no data for him this window (often Yahoo, whose history is still short — shorter windows fill it in). A player needs ESPN plus at least one other source to appear at all — one source moving alone, with nobody else to check it against, isn't shown no matter how big that move looks, and ESPN specifically has to be one of the sources backing it (see the code comment for why). Rows are sorted so players whose sources actually agree on direction surface above ones where only a single source backs the move — a real disagreement between tracked sources is still shown, not hidden, just ranked lower._
+_Last 7 days, as of 2026-12-08. `*_then`/`*_now` are that source's OWN ADP 7 days ago and today — a lower number now than then means rising, higher means falling. '—' means that source has no data for him this window (often Yahoo, whose history is still short — shorter windows fill it in). A player needs ESPN plus at least one other source to appear at all — one source moving alone, with nobody else to check it against, isn't shown no matter how big that move looks, and ESPN specifically has to be one of the sources backing it (see the code comment for why). Rows are sorted so players whose sources actually agree on direction surface above ones where only a single source backs the move — a real disagreement between tracked sources is still shown, not hidden, just ranked lower._
 
 
 ### Rising
 
 | player | pos | espn_then | espn_now | sleeper_then | sleeper_now | yahoo_then | yahoo_now |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Blake Corum | RB | 104.9 | 90.9 | 100.3 | 100.3 | 99.8 | 99.7 |
-| Rhamondre Stevenson | RB | 117.3 | 105.4 | 78.1 | 78.4 | 73.8 | 73.8 |
-| T.J. Hockenson | TE | 131.2 | 119.4 | 163.5 | 163.4 | 125.1 | 124.9 |
-| DeVonta Smith | WR | 56.9 | 46.8 | 33.2 | 33.3 | 30.3 | 30.3 |
+| Rhamondre Stevenson | RB | 116.7 | 104.2 | 78.1 | 78.4 | 73.8 | 73.8 |
+| T.J. Hockenson | TE | 130.8 | 120.6 | 163.5 | 163.4 | 125.1 | 124.9 |
+| DeVonta Smith | WR | 55 | 46.8 | 33.3 | 33.3 | 30.3 | 30.3 |
+| Blake Corum | RB | 102 | 94.8 | 100.3 | 100.3 | 99.7 | 99.7 |
 
 
 ### Falling
 
 | player | pos | espn_then | espn_now | sleeper_then | sleeper_now | yahoo_then | yahoo_now |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Emmett Johnson | RB | 111.5 | 136.4 | — | — | 117.1 | 115.9 |
-| Cam Skattebo | RB | 59.7 | 80.7 | 40.1 | 40.1 | 43 | 43 |
-| Colston Loveland | TE | 55.7 | 76.1 | 39.3 | 39.4 | 41.6 | 41.6 |
-| Parker Washington | WR | 64.5 | 81.2 | 71.8 | 72.5 | 71.7 | 71.7 |
-| Saquon Barkley | RB | 37.6 | 51.1 | 11.2 | 11.2 | 12 | 12.1 |
-| Tee Higgins | WR | 33.7 | 46.4 | 36 | 36 | 34.4 | 34.4 |
-| Bo Nix | QB | 126.1 | 138.7 | 116.8 | 116.9 | 98.8 | 98.8 |
-| Josh Downs | WR | 133.1 | 144.9 | 113.5 | 113.5 | 102.2 | 102.2 |
-| David Montgomery | RB | 108.2 | 119.2 | 46.8 | 46.9 | 53.8 | 53.8 |
-| Dallas Goedert | TE | 136.4 | 147.3 | 119.1 | 118.7 | 103.5 | 103.5 |
-| Brock Purdy | QB | 57.9 | 68.8 | 122.3 | 122.3 | 93.4 | 93.4 |
-| DJ Moore | WR | 75.5 | 85.6 | 53 | 53 | 57.1 | 57.1 |
-| Jaylen Warren | RB | 86.1 | 95.6 | 70 | 70 | 73.8 | 73.7 |
-| Quinshon Judkins | RB | 82 | 91.4 | 53.9 | 54.3 | 54.9 | 55 |
-| Bhayshul Tuten | RB | 64.6 | 73.7 | 62.3 | 62.3 | 60.6 | 60.6 |
-| Luther Burden III | WR | 80 | 88.8 | 56.2 | 55.3 | 57 | 57 |
-| Patrick Mahomes | QB | 71.5 | 80.3 | 110.2 | 110.2 | 102.6 | 102.5 |
-| Stefon Diggs | WR | 108.1 | 116.9 | 104.5 | 104.5 | 106.1 | 106 |
-| Aaron Jones Sr. | RB | 130.2 | 139 | 127.9 | 127.9 | 120.2 | 120.1 |
-| A.J. Brown | WR | 66.9 | 75.2 | 17.4 | 17.4 | 27.8 | 27.8 |
+| Emmett Johnson | RB | 113 | 143 | — | — | 116.6 | 115.9 |
+| Cam Skattebo | RB | 60.5 | 85.3 | 40 | 40.1 | 43 | 43 |
+| Colston Loveland | TE | 57.7 | 77.8 | 39.3 | 39.4 | 41.6 | 41.6 |
+| Parker Washington | WR | 66.9 | 85 | 71.8 | 72.5 | 71.7 | 71.7 |
+| Patrick Mahomes | QB | 71.9 | 85.2 | 110.2 | 110.2 | 102.5 | 102.5 |
+| Bo Nix | QB | 127.4 | 140.5 | 116.8 | 116.9 | 98.8 | 98.8 |
+| Tee Higgins | WR | 35.4 | 48.1 | 36 | 36 | 34.4 | 34.4 |
+| Jaylen Warren | RB | 87.3 | 99.7 | 70 | 70 | 73.7 | 73.7 |
+| Jonah Coleman | RB | 82.4 | 94.8 | 164.9 | 164.8 | 116.8 | 116.2 |
+| Saquon Barkley | RB | 38.9 | 50.9 | 11.2 | 11.2 | 12 | 12.1 |
+| Josh Downs | WR | 134.9 | 146.4 | 113.5 | 113.5 | 102.2 | 102.2 |
+| Dallas Goedert | TE | 137.5 | 148.7 | 119.1 | 118.7 | 103.5 | 103.5 |
+| Stefon Diggs | WR | 109.2 | 120.4 | 104.2 | 104.5 | 106.1 | 106 |
+| David Montgomery | RB | 109.4 | 120.5 | 46.8 | 46.9 | 53.8 | 53.8 |
+| DJ Moore | WR | 76.3 | 86.6 | 53 | 53 | 57.1 | 57.1 |
+| Matthew Golden | WR | 59.8 | 70.2 | 125 | 125 | 119.1 | 119.1 |
+| Aaron Jones Sr. | RB | 131 | 141.2 | 127.9 | 127.9 | 120.2 | 120.1 |
+| Brock Purdy | QB | 60.7 | 70.4 | 122.3 | 122.3 | 93.4 | 93.4 |
+| Jordan Love | QB | 121.3 | 130.7 | 158.5 | 158.5 | 118.3 | 118.2 |
+| Isaiah Likely | TE | 68.8 | 78 | 105.1 | 104.7 | 106.2 | 106.1 |
 
 
 ## Value board
 
 
-_12-team PPR, 1QB/2RB/2WR/1TE/1FLEX. Replacement level: QB13 199pts, RB27 132pts, WR35 131pts, TE13 105pts, K13 90pts, DEF13 65pts._
+_12-team PPR, 1QB/2RB/2WR/1TE/1FLEX. Replacement level: QB13 193pts, RB27 128pts, WR35 128pts, TE13 101pts, K13 89pts, DEF13 65pts._
 
 
 _`espn_pts`/`sleeper_pts`: each source's own PPR projection, compare them yourself. `drafted_as`/`produces_like` are his rank by ADP vs. by production, per position — the gap between them is the story. `grade` curves the underlying point edge within his own position (A/B = top ~30%). A player must also project ABOVE replacement level to appear — outproducing the typical pick at your draft slot doesn't help if the whole neighborhood is worse than a waiver-wire add. Only A/B players make this board, listed alphabetically — an empty or short section means there's no real value in that range, not a bug._
 
 
-_2333 players excluded league-wide: fewer than 2 real ADP sources after removing values censored at a source's ceiling._
+_2334 players excluded league-wide: fewer than 2 real ADP sources after removing values censored at a source's ceiling._
 
 
-_34 more excluded league-wide: fewer than 2 projection sources, so "produces_like" would really just be one source's unchecked number — often because a player was dropped from one source's pool (e.g. a season-ending injury) while the other hasn't caught up yet._
+_33 more excluded league-wide: fewer than 2 projection sources, so "produces_like" would really just be one source's unchecked number — often because a player was dropped from one source's pool (e.g. a season-ending injury) while the other hasn't caught up yet._
 
 
-_33 more excluded league-wide: ADP beyond 156 picks (12-team, 13 rounds) — most real drafters spend their last few rounds on K/DEF, not another skill player, so an ADP average past this depth isn't a real signal that someone is actually being drafted there._
+_36 more excluded league-wide: ADP beyond 156 picks (12-team, 13 rounds) — most real drafters spend their last few rounds on K/DEF, not another skill player, so an ADP average past this depth isn't a real signal that someone is actually being drafted there._
 
 
 ### QB
 
 | player | pos | adp | round | drafted_as | produces_like | grade | espn_pts | sleeper_pts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Brock Purdy | QB | 93.4 | 8.7 | QB8 | QB3 | B | 125 | 303 |
-| Trevor Lawrence | QB | 82 | 7.8 | QB6 | QB5 | B | 113 | 303 |
+| Brock Purdy | QB | 93.4 | 8.7 | QB8 | QB2 | B | 112 | 303 |
 
 
 ### RB
 
 | player | pos | adp | round | drafted_as | produces_like | grade | espn_pts | sleeper_pts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Bucky Irving | RB | 43.8 | 4.6 | RB17 | RB11 | A | 119 | 197 |
-| Chuba Hubbard | RB | 80.8 | 7.6 | RB26 | RB19 | B | 121 | 148 |
-| D'Andre Swift | RB | 45.6 | 4.7 | RB19 | RB14 | B | 91 | 208 |
-| Travis Etienne Jr. | RB | 43.9 | 4.6 | RB18 | RB16 | B | 81 | 208 |
+| Bucky Irving | RB | 43.8 | 4.6 | RB17 | RB12 | A | 102 | 197 |
+| D'Andre Swift | RB | 48 | 4.9 | RB19 | RB13 | B | 72 | 208 |
 
 
 ### WR
 
 | player | pos | adp | round | drafted_as | produces_like | grade | espn_pts | sleeper_pts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Christian Watson | WR | 65 | 6.3 | WR24 | WR17 | B | 88 | 208 |
-| Matthew Golden | WR | 119.1 | 10.8 | WR39 | WR27 | A | 96 | 170 |
-| Mike Evans | WR | 70.3 | 6.8 | WR26 | WR12 | A | 88 | 222 |
-| Parker Washington | WR | 72.5 | 7 | WR27 | WR19 | B | 79 | 212 |
+| Christian Watson | WR | 66.6 | 6.5 | WR24 | WR20 | B | 74 | 208 |
+| Mike Evans | WR | 70.3 | 6.8 | WR26 | WR12 | A | 75 | 222 |
+| Parker Washington | WR | 72.5 | 7 | WR27 | WR17 | A | 78 | 212 |
 
 
 ### TE
 
 | player | pos | adp | round | drafted_as | produces_like | grade | espn_pts | sleeper_pts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| George Kittle | TE | 77.7 | 7.4 | TE9 | TE4 | B | 83 | 169 |
-| Sam LaPorta | TE | 62.6 | 6.1 | TE5 | TE3 | B | 64 | 197 |
-| Travis Kelce | TE | 89.1 | 8.3 | TE10 | TE7 | B | 71 | 171 |
+| George Kittle | TE | 77.7 | 7.4 | TE9 | TE6 | B | 70 | 169 |
+| Isaiah Likely | TE | 104.7 | 9.6 | TE12 | TE9 | B | 62 | 157 |
+| Travis Kelce | TE | 93.6 | 8.7 | TE11 | TE8 | B | 56 | 171 |
 
 
 ## Strength of schedule
@@ -171,11 +167,11 @@ _Both are placings, not magnitudes: three playoff games swing much wider than fo
 
 | player | team | bye | adp | weeks 1-14 | weeks 15-17 | playoff shift |
 | --- | --- | --- | --- | --- | --- | --- |
-| Kirk Cousins | MIN | 6 | 133.7 | C · 16th hardest | A · 1st easiest | much easier |
+| Kirk Cousins | MIN | 6 | 134.9 | C · 16th hardest | A · 1st easiest | much easier |
 | Matthew Stafford | LAR | 11 | 98.6 | D · 10th hardest | A · 2nd easiest | much easier |
-| Trevor Lawrence | JAX | 7 | 82 | C · 11th easiest | A · 3rd easiest | much easier |
+| Trevor Lawrence | JAX | 7 | 92.3 | C · 11th easiest | A · 3rd easiest | much easier |
 | Jaxson Dart | NYG | 8 | 97.4 | B · 8th easiest | A · 4th easiest | much easier |
-| Bryce Young | CAR | 5 | 160.8 | D · 7th hardest | B · 9th easiest | easier |
+| Tyler Shough | NO | 8 | 162.9 | C · 14th hardest | B · 7th easiest | much easier |
 
 
 #### Hardest
@@ -185,7 +181,7 @@ _Both are placings, not magnitudes: three playoff games swing much wider than fo
 | Jalen Hurts | PHI | 10 | 58.9 | A · 1st easiest | D · 7th hardest | much harder |
 | Bo Nix | DEN | 10 | 116.9 | C · 12th hardest | D · 6th hardest | much harder |
 | Sam Darnold | SEA | 11 | 141.8 | B · 5th easiest | D · 5th hardest | much harder |
-| Jayden Daniels | WAS | 7 | 59.2 | B · 6th easiest | F · 4th hardest | much harder |
+| Jayden Daniels | WAS | 7 | 59.9 | B · 6th easiest | F · 4th hardest | much harder |
 | Brock Purdy | SF | 8 | 93.4 | C · 13th easiest | F · 2nd hardest | much harder |
 
 
@@ -210,7 +206,7 @@ _Both are placings, not magnitudes: three playoff games swing much wider than fo
 | David Montgomery | HOU | 8 | 53.8 | B · 9th easiest | D · 7th hardest | harder |
 | Bucky Irving | TB | 10 | 43.8 | C · 12th easiest | D · 6th hardest | harder |
 | Saquon Barkley | PHI | 10 | 12.1 | A · 2nd easiest | D · 4th hardest | much harder |
-| Kenneth Walker III | KC | 5 | 15.9 | C · 14th easiest | F · 3rd hardest | much harder |
+| Kenneth Walker III | KC | 5 | 17 | C · 14th easiest | F · 3rd hardest | much harder |
 | Christian McCaffrey | SF | 8 | 6.4 | C · 16th easiest | F · 2nd hardest | much harder |
 
 
@@ -225,7 +221,7 @@ _Both are placings, not magnitudes: three playoff games swing much wider than fo
 | Justin Jefferson | MIN | 6 | 13.8 | B · 9th easiest | A · 4th easiest | easier |
 | Ja'Marr Chase | CIN | 6 | 3.9 | B · 6th easiest | B · 6th easiest | easier |
 | Puka Nacua | LAR | 11 | 5.6 | C · 9th hardest | B · 8th easiest | easier |
-| CeeDee Lamb | DAL | 14 | 10 | C · 10th easiest | B · 9th easiest | easier |
+| CeeDee Lamb | DAL | 14 | 10.3 | C · 10th easiest | B · 9th easiest | easier |
 
 
 #### Hardest
